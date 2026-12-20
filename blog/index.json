@@ -1,5 +1,21 @@
 [
   {
+    "slug": "news/2026-12-20-grokbot-ningbo",
+    "title": "Grok Bot Meetup 宁波站复盘：夏争用一款 28L 背包讲解多 Agent 分工",
+    "description": "在 SpaceXSI 社区宁波站，夏争以广告有点击却没有加购的背包为例，拆解数据、投放和站点三个 Bot 如何定位问题、提出草案，并把预算与发布交给人审核。",
+    "date": "2026-12-20",
+    "category": "news",
+    "tags": [
+      "GrokBot",
+      "品牌出海",
+      "多 Agent 协作",
+      "宁波"
+    ],
+    "author": "CRAZYAIGC",
+    "image": "/images/content/blog/news/2026-12-20-grokbot-ningbo.webp",
+    "featured": false
+  },
+  {
     "slug": "insights/2026-08-29-what-is-fde-enterprise-ai-deployment",
     "title": "什么是 FDE？企业 AI 前沿部署工程师的职责、边界与落地流程",
     "description": "FDE 位于业务与工程之间，负责把企业真实需求转化为可部署、可验收、可持续迭代的 AI 解决方案。了解 FDE 与咨询顾问、软件工程师和实施服务商的区别。",
