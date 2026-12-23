@@ -13,7 +13,13 @@
     ],
     "author": "CRAZYAIGC",
     "image": "/images/content/blog/news/2026-12-20-grokbot-ningbo.webp",
-    "featured": false
+    "featured": false,
+    "event": {
+      "date": "2026-12-20",
+      "category": "themed",
+      "title": "Grok Bot Meetup 宁波站｜GrokBot 驱动品牌出海最佳实践",
+      "titleEn": "Grok Bot Meetup Ningbo: Taking Brands Global with GrokBot"
+    }
   },
   {
     "slug": "insights/2026-08-29-what-is-fde-enterprise-ai-deployment",

@@ -7,6 +7,11 @@ tags: ["GrokBot", "品牌出海", "多 Agent 协作", "宁波"]
 author: "CRAZYAIGC"
 image: "/images/content/blog/news/2026-12-20-grokbot-ningbo.webp"
 featured: false
+event:
+  date: "2026-12-20"
+  category: themed
+  title: "Grok Bot Meetup 宁波站｜GrokBot 驱动品牌出海最佳实践"
+  titleEn: "Grok Bot Meetup Ningbo: Taking Brands Global with GrokBot"
 ---
 
 2026 年 12 月 20 日，SpaceXSI 社区在宁波电竞演艺中心举办 Grok Bot Meetup Ningbo。乐此不疲 AI 创始人夏争受邀分享《GrokBot 驱动品牌出海最佳实践》。他带到现场的是一道跨境团队熟悉的题：一款 28L 登机旅行背包，广告有人点，购物车却没有动静。该先查数据、换广告，还是改商品页？
